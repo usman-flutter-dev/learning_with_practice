@@ -1,0 +1,48 @@
+{
+    "Success": "true",
+    "message": "All products fetched successfully with attributes",
+    "data":[
+    // 1st Obj Starts
+        {
+      "id": "11",
+      "name": "hand bag",
+      "image": "https://logixadev.com/SarmadFarid/EcomApp/assets/1753543369_IMG-20250726-WA0044.jpg",
+      "salePrice": "1900",
+      "offer": "10",
+      "rating": "0",
+      "rating_count": "0",
+      "des": "buy One get 1 free",
+      "shortDes": "stylish bag",
+      "minQuantity": "100",
+      "cat_id": "2",
+      "sub_cat_id": "23",
+      "SubCatName": "Unknown SubCategory",
+      "CatName": "Unknown Category",
+      "images": [
+        {
+          "id": "21",
+          "image": "https://logixadev.com/SarmadFarid/EcomApp/assets/1757397584_scaled_1000046211.jpg",
+          "pid": "11"
+        }
+      ],
+      "colors": [
+        {
+          "id": "28",
+          "color": "#51CB16",
+          "colorName": "Green ",
+          "pid": "11"
+        }
+      ],
+      "sizes": [
+        {
+          "id": "19",
+          "size": "long ",
+          "pid": "11"
+        }
+      ]
+    },
+
+    // 1st Obj Ends
+    
+    ]
+}

@@ -1,0 +1,53 @@
+First correction (important):
+There is no “GetBox” in GetX.
+Many people casually say “GetBox” because internally it’s a box-like store.
+
+I’ll use the correct name: GetStorage.
+
+What is GetStorage (a.k.a “GetBox”)?
+GetStorage is:
+✔ A lightweight local key–value storage
+✔ Made by the GetX author
+✔ Works synchronously
+✔ Faster and simpler than SharedPreferences
+
+Think of it as:
+🗃️ A small local box where you put values
+and instantly get them back — no await.
+
+Why does GetStorage exist?
+Because SharedPreferences has problems:
+Problems with SharedPreferences
+✔ Async everywhere (await)
+✔ Boilerplate code
+✔ Slow for frequent reads
+✔ Annoying for state-based logic
+✔ GetX created GetStorage to solve:
+✔ App state persistence
+✔ Auth state
+✔ Theme / language
+✔ User session data
+
+What GetStorage in GetX is GOOD for
+✔ Login state
+✔ Auth token
+✔ Theme mode (dark/light)
+✔ Language selection
+✔ Onboarding flag
+✔ User preferences
+✔ Small app data
+❌ NOT for large databases
+❌ NOT for complex queries
+
+
+
+//
+
+1️⃣ FutureBuilder (step-by-step)
+2️⃣ GET with error handling
+3️⃣ POST API (send data)
+4️⃣ PUT / DELETE
+5️⃣ Loading, error, empty states
+6️⃣ Real interview questions + answers
+7️⃣ Common beginner mistakes
+8️⃣ API architecture (clean way)
